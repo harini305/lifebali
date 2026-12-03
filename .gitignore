@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.source-assets/
+.skill-reference/
+.taste-skill/
+docs/
+source-assets/
+original-assets/
+.vercel/
+.env*
+!.env.example
+.qa*
+*.log
+.DS_Store

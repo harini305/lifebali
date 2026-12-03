@@ -1,0 +1,10 @@
+.source-assets/
+.skill-reference/
+.taste-skill/
+docs/
+source-assets/
+original-assets/
+.qa*
+*.log
+.env*
+.vercel/
